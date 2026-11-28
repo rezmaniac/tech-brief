@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T15:57:39.703088+00:00",
+  "generatedAt": "2026-11-28T14:54:36.482455+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-    "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-    "description": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+    "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+    "description": "Kindles are getting costlier faster than they're getting better.",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
@@ -12,9 +12,54 @@
   },
   "stories": [
     {
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "description": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "description": "Kindles are getting costlier faster than they're getting better.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "description": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Bavorák, který může spasit Mnichov a německý autoland s ním. Jen mu musíte přijít na chuť",
+      "url": "https://cc.cz/bavorak-ktery-muze-spasit-mnichov-a-nemecky-autoland-s-nim-jen-mu-musite-prijit-na-chut/",
+      "description": "Elektrické i3 je novou tváří nejprodávanějšího BMW. Testovaný kus by stál přes dva miliony korun, za volantem se ale chová jako spalovací trojka. Článek Bavorák, který může spasit Mnichov a německý autoland s ním. Jen mu musíte přijít na chuť se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "The best Black Friday deals Ars could find",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
@@ -30,17 +75,17 @@
       "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24",
-      "url": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
-      "description": "If you’re picking up any gifts that require AA batteries, it’s not a bad idea to buy a set you can keep using long after the holidays. Thankfully, you can currently get a 12-pack of Zepath’s rechargeable 3,000mWh AAs on Amazon with a charger for $23.99 ($8 off) for Black Friday, which is a new […]",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,18 +93,18 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Jako nejlepší detektiv na světě. Umělá inteligence prohledala zapadlé archivy a vyřešila 200 let starou záhadu",
-      "url": "https://cc.cz/jako-nejlepsi-detektiv-na-svete-umela-inteligence-prohledala-zapadle-archivy-a-vyresila-200-let-starou-zahadu/",
-      "description": "Model od OpenAI prošel dobové dopisy obchodníků i akademické práce. Nakonec vypátral francouzského šlechtice i jeho rukopis. Článek Jako nejlepší detektiv na světě. Umělá inteligence prohledala zapadlé archivy a vyřešila 200 let starou záhadu se nejdříve objevil na CzechCrunch .",
+      "title": "Češi zkoušeli otočit legendární Xerox, teď ale prodávají akcie a sčítají ztráty. Ty jdou do stamilionů",
+      "url": "https://cc.cz/cesi-zkouseli-otocit-legendarni-xerox-ted-ale-prodavaji-akcie-a-scitaji-ztraty-ty-jdou-do-stamilionu/",
+      "description": "František Bostl a jeho fond Starteepo postupně získali podíl v legendárním výrobci kopírek, teď se ho ale zbavují, akcie klesla pod dolar. Článek Češi zkoušeli otočit legendární Xerox, teď ale prodávají akcie a sčítají ztráty. Ty jdou do stamilionů se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-      "description": "We polled the Ars staff about their favorite pickups this year; here's the list.",
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "description": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
@@ -75,17 +120,17 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-      "description": "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon, Best Buy, and Walmart. They originally sold for $249, but are commonly available for $199 outside major deal events. The best price that we’ve previously seen […]",
+      "title": "Here’s how to make that new Black Friday TV look its best",
+      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
+      "description": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,18 +138,18 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Nepodařilo se naplnit slibované vize. Básnická síť, do které Karel Janeček vložil přes 70 milionů, končí",
-      "url": "https://cc.cz/nepodarilo-se-naplnit-slibovane-vize-basnicka-sit-do-ktere-karel-janecek-vlozil-pres-70-milionu-konci/",
-      "description": "Česká síť pro básníky Poetizer míří do konkursu. V roce 2018 ji založili manželé Johana a Lukáš Sedláčkovi, velké plány na globální projekt nevyšly. Článek Nepodařilo se naplnit slibované vize. Básnická síť, do které Karel Janeček vložil přes 70 milionů, končí se nejdříve objevil na CzechCrunch .",
+      "title": "Dědkův Jablotron opět naděloval před Vánoci. Uklízečky i manažeři si v průměru mohli přilepšit o 150 tisíc",
+      "url": "https://cc.cz/dedkuv-jablotron-opet-nadeloval-pred-vanoci-uklizecky-i-manazeri-si-v-prumeru-mohli-prilepsit-o-150-tisic/",
+      "description": "Třináct pracovníků jablonecké skupiny si dosud peníze nevybralo. Na virtuálních účtech už má každý z nich naspořeno téměř 600 tisíc korun. Článek Dědkův Jablotron opět naděloval před Vánoci. Uklízečky i manažeři si v průměru mohli přilepšit o 150 tisíc se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-      "description": "There’s just one thing we still don’t know: How much will they cost?",
+      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+      "description": "We polled the Ars staff about their favorite pickups this year; here's the list.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
@@ -120,54 +165,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Buying a laptop right now is rough, but these Black Friday deals help",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "description": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last-gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. But thankfully, Black Friday can offer a tiny […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
-    },
-    {
-      "title": "Kimi for Science: More scientific ideas, made possible",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Malé město místo haly. U Prahy roste byznys park, kde vedle sebe sídlí pekárna, fitness a výrobce supravodičů",
-      "url": "https://cc.cz/male-mesto-misto-haly-u-prahy-roste-byznys-park-kde-vedle-sebe-sidli-pekarna-fitness-a-vyrobce-supravodicu/",
-      "description": "Contera už v pěti městech mění brownfieldy v moderní byznys parky pro malé a střední firmy. Nabízejí flexibilní prostory s možností dalšího růstu. Článek Malé město místo haly. U Prahy roste byznys park, kde vedle sebe sídlí pekárna, fitness a výrobce supravodičů se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "description": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
-    },
-    {
-      "title": "The absolute best Black Friday deals we’ve found (so far)",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "description": "This year’s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can’t guarantee a deal you’ve had […]",
+      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "description": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,12 +175,12 @@
     }
   ],
   "curiosity": {
-    "title": "A month with the iPhone Duo has changed how I use my phone",
-    "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-    "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-    "source": "TechCrunch",
+    "title": "Here’s how to make that new Black Friday TV look its best",
+    "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
+    "description": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
+    "source": "The Verge",
     "language": "en",
-    "category": "Hardware",
-    "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   }
 }
