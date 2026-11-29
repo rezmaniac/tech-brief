@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:54:36.482455+00:00",
+  "generatedAt": "2026-11-29T14:53:33.222782+00:00",
   "label": "Daily Work Radar",
   "topStory": {
     "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
@@ -21,26 +21,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Security",
-      "workSignal": "Useful context for safer tools, dependencies, or processes."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "description": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
+      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+      "description": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,9 +48,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Bavorák, který může spasit Mnichov a německý autoland s ním. Jen mu musíte přijít na chuť",
-      "url": "https://cc.cz/bavorak-ktery-muze-spasit-mnichov-a-nemecky-autoland-s-nim-jen-mu-musite-prijit-na-chut/",
-      "description": "Elektrické i3 je novou tváří nejprodávanějšího BMW. Testovaný kus by stál přes dva miliony korun, za volantem se ale chová jako spalovací trojka. Článek Bavorák, který může spasit Mnichov a německý autoland s ním. Jen mu musíte přijít na chuť se nejdříve objevil na CzechCrunch .",
+      "title": "Top příběhy týdne: Bratři a jejich zahradní garáže, matematický průlom a král interkomů",
+      "url": "https://cc.cz/top-pribehy-tydne-bratri-a-jejich-zahradni-garaze-matematicky-prulom-a-kral-interkomu/",
+      "description": "Jako každou neděli vám přinášíme pravidelný přehled toho nejzajímavějšího, co jsme v končícím týdnu na CzechCrunchi napsali a natočili. Článek Top příběhy týdne: Bratři a jejich zahradní garáže, matematický průlom a král interkomů se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -66,40 +66,40 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "description": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Češi zkoušeli otočit legendární Xerox, teď ale prodávají akcie a sčítají ztráty. Ty jdou do stamilionů",
-      "url": "https://cc.cz/cesi-zkouseli-otocit-legendarni-xerox-ted-ale-prodavaji-akcie-a-scitaji-ztraty-ty-jdou-do-stamilionu/",
-      "description": "František Bostl a jeho fond Starteepo postupně získali podíl v legendárním výrobci kopírek, teď se ho ale zbavují, akcie klesla pod dolar. Článek Češi zkoušeli otočit legendární Xerox, teď ale prodávají akcie a sčítají ztráty. Ty jdou do stamilionů se nejdříve objevil na CzechCrunch .",
+      "title": "Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor",
+      "url": "https://cc.cz/zenu-si-musite-najit-nez-zbohatnete-ai-horecka-v-san-francisku-udelala-z-prvniho-rande-pracovni-pohovor/",
+      "description": "Lidé z AI startupů skoro neopouštějí práci. Na lásku jim zbývá málo času, a tak ji řeší jako další projekt. Článek Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
       "title": "Intel faced a choice: Give Trump 10% or face the consequences",
@@ -111,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Is Alice Huang a spy or not?",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "description": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "description": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "description": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,9 +138,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Dědkův Jablotron opět naděloval před Vánoci. Uklízečky i manažeři si v průměru mohli přilepšit o 150 tisíc",
-      "url": "https://cc.cz/dedkuv-jablotron-opet-nadeloval-pred-vanoci-uklizecky-i-manazeri-si-v-prumeru-mohli-prilepsit-o-150-tisic/",
-      "description": "Třináct pracovníků jablonecké skupiny si dosud peníze nevybralo. Na virtuálních účtech už má každý z nich naspořeno téměř 600 tisíc korun. Článek Dědkův Jablotron opět naděloval před Vánoci. Uklízečky i manažeři si v průměru mohli přilepšit o 150 tisíc se nejdříve objevil na CzechCrunch .",
+      "title": "Pomezí Karlína a Libně se dál proměňuje. Vyroste tu kubismem inspirovaný dům s 53 byty a střešní terasou",
+      "url": "https://cc.cz/pomezi-karlina-a-libne-se-dal-promenuje-vyroste-tu-kubismem-inspirovany-dum-s-53-byty-a-stresni-terasou/",
+      "description": "U metra Palmovka vyroste rezidenční dům Kubis od studia Aulík Fišer Zalabák. Metrostav Development stavbu zahájil letos na podzim. Článek Pomezí Karlína a Libně se dál proměňuje. Vyroste tu kubismem inspirovaný dům s 53 byty a střešní terasou se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -156,18 +156,18 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "X finally gets parental controls after 20 years",
-      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "description": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "description": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,9 +175,9 @@
     }
   ],
   "curiosity": {
-    "title": "Here’s how to make that new Black Friday TV look its best",
-    "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-    "description": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
+    "title": "The AO3 outage that threw the fanfic world into chaos",
+    "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+    "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
     "source": "The Verge",
     "language": "en",
     "category": "Dev",
