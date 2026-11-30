@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T14:53:33.222782+00:00",
+  "generatedAt": "2026-11-30T18:03:25.862408+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-    "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-    "description": "Kindles are getting costlier faster than they're getting better.",
+    "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+    "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+    "description": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
@@ -12,35 +12,35 @@
   },
   "stories": [
     {
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "description": "Kindles are getting costlier faster than they're getting better.",
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "description": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "description": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
     },
     {
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "description": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
+      "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+      "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+      "description": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,44 +48,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Top příběhy týdne: Bratři a jejich zahradní garáže, matematický průlom a král interkomů",
-      "url": "https://cc.cz/top-pribehy-tydne-bratri-a-jejich-zahradni-garaze-matematicky-prulom-a-kral-interkomu/",
-      "description": "Jako každou neděli vám přinášíme pravidelný přehled toho nejzajímavějšího, co jsme v končícím týdnu na CzechCrunchi napsali a natočili. Článek Top příběhy týdne: Bratři a jejich zahradní garáže, matematický průlom a král interkomů se nejdříve objevil na CzechCrunch .",
+      "title": "Faktury bez přepisování byly jen začátek. České Digitoo míří k autonomnímu účetnictví a roste o 400 procent",
+      "url": "https://cc.cz/faktury-bez-prepisovani-byly-jen-zacatek-ceske-digitoo-miri-k-autonomnimu-ucetnictvi-a-roste-o-400-procent/",
+      "description": "Nový AI model startupu Digitoo.ai v testování zpracoval 954 z 1 000 faktur bez lidského posouzení. Firma tak míří k autonomnímu účetnictví. Článek Faktury bez přepisování byly jen začátek. České Digitoo míří k autonomnímu účetnictví a roste o 400 procent se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "The best Black Friday deals Ars could find",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "description": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "description": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]",
+      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "description": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned spaceship action. Perhaps […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,44 +93,44 @@
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor",
-      "url": "https://cc.cz/zenu-si-musite-najit-nez-zbohatnete-ai-horecka-v-san-francisku-udelala-z-prvniho-rande-pracovni-pohovor/",
-      "description": "Lidé z AI startupů skoro neopouštějí práci. Na lásku jim zbývá málo času, a tak ji řeší jako další projekt. Článek Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor se nejdříve objevil na CzechCrunch .",
+      "title": "Katalogový kýč, nebo dokonalý byznysový stroj? Jak v zákulisí funguje privátní ostrov na Maledivách",
+      "url": "https://cc.cz/katalogovy-kyc-nebo-dokonaly-byznysovy-stroj-jak-v-zakulisi-funguje-privatni-ostrov-na-maledivach/",
+      "description": "Maledivy jsou třetí nejžádanější exotickou destinací Čechů. Turismus živí celou zemi a financuje přežití křehkých korálových útesů. Článek Katalogový kýč, nebo dokonalý byznysový stroj? Jak v zákulisí funguje privátní ostrov na Maledivách se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "description": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "description": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "description": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
+      "title": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
+      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "description": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Cyber Monday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "Disk Utility needs loving care and attention",
-      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,36 +138,36 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Pomezí Karlína a Libně se dál proměňuje. Vyroste tu kubismem inspirovaný dům s 53 byty a střešní terasou",
-      "url": "https://cc.cz/pomezi-karlina-a-libne-se-dal-promenuje-vyroste-tu-kubismem-inspirovany-dum-s-53-byty-a-stresni-terasou/",
-      "description": "U metra Palmovka vyroste rezidenční dům Kubis od studia Aulík Fišer Zalabák. Metrostav Development stavbu zahájil letos na podzim. Článek Pomezí Karlína a Libně se dál proměňuje. Vyroste tu kubismem inspirovaný dům s 53 byty a střešní terasou se nejdříve objevil na CzechCrunch .",
+      "title": "Nabrat úvěry? Je to lákavé, ale potřebujete disciplínu a plán, jinak přijde neveselá dohra, říká Raška",
+      "url": "https://cc.cz/nabrat-uvery-je-to-lakave-ale-potrebujete-disciplinu-a-plan-jinak-prijde-nevesela-dohra-rika-raska/",
+      "description": "Majitel investiční skupiny Natland Tomáš Raška vystoupil na konferenci Money Maker, kde hovořil o roli dluhů v podnikání a o kreditním financování. Článek Nabrat úvěry? Je to lákavé, ale potřebujete disciplínu a plán, jinak přijde neveselá dohra, říká Raška se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-      "description": "We polled the Ars staff about their favorite pickups this year; here's the list.",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "description": "The former AI partners are trading accusations as they prepare to compete in hardware.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
+      "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+      "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+      "description": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,9 +175,9 @@
     }
   ],
   "curiosity": {
-    "title": "The AO3 outage that threw the fanfic world into chaos",
-    "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-    "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
+    "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+    "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+    "description": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
     "source": "The Verge",
     "language": "en",
     "category": "Dev",
