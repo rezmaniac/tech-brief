@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T00:54:42.647667+00:00",
+  "generatedAt": "2026-12-03T06:02:02.345402+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-    "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-    "description": "The FAA head flagged a tech issue without committing to a better process.",
+    "title": "Here's what we know about China's recent test of a space weapon",
+    "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+    "description": "The test unfolded several hundred miles above Earth in late October.",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
@@ -12,125 +12,35 @@
   },
   "stories": [
     {
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "description": "The FAA head flagged a tech issue without committing to a better process.",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "description": "The test unfolded several hundred miles above Earth in late October.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "description": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
     },
     {
-      "title": "Congress passed a giant infrastructure bill",
-      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "description": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Zemřel legendární investor Warren Buffett. Zakladateli Berkshire Hathaway a věštci z Omahy bylo 96 let",
-      "url": "https://cc.cz/zemrel-legendarni-investor-warren-buffett-zakladateli-berkshire-hathaway-a-vestci-z-omahy-bylo-96-let/",
-      "description": "Společnost Berkshire Hathaway oznámila, že Věštec z Omahy zemřel v úterý v klidu. Firmu řídil šest dekád, od ledna ji vede Greg Abel. Článek Zemřel legendární investor Warren Buffett. Zakladateli Berkshire Hathaway a věštci z Omahy bylo 96 let se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "description": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-      "description": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "description": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
       "source": "The Verge",
       "language": "en",
       "category": "Security",
       "workSignal": "Useful context for safer tools, dependencies, or processes."
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Na Zanzibaru vybudovali luxusní resort s českým rukopisem. Teď ho prodali za více než 1,75 miliardy",
-      "url": "https://cc.cz/na-zanzibaru-vybudovali-luxusni-resort-s-ceskym-rukopisem-ted-ho-prodali-za-vice-nez-175-miliardy/",
-      "description": "Na dvanácti hektarech vyrostlo 56 vil a bungalovů obklopených tropickými zahradami. Klíčovou roli při zrodu projektu sehrál investor Václav Dejčmar. Článek Na Zanzibaru vybudovali luxusní resort s českým rukopisem. Teď ho prodali za více než 1,75 miliardy se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-      "description": "Xerox is making new QR code stickers for the affected devices in the UK.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "description": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,49 +48,139 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Ztracená Evropa? Naopak, prožívá technologický boom. Investice rapidně rostou a překonávají rekordy",
-      "url": "https://cc.cz/ztracena-evropa-naopak-proziva-technologicky-boom-investice-rapidne-rostou-a-prekonavaji-rekordy/",
-      "description": "Vybíráme to nejdůležitější, co zaznělo v nové zprávě o stavu technologického sektoru na starém kontinentu. Článek Ztracená Evropa? Naopak, prožívá technologický boom. Investice rapidně rostou a překonávají rekordy se nejdříve objevil na CzechCrunch .",
+      "title": "Pošlete MenTa do Afriky bez navigace. YouTuber chystá film, jehož děj mohou změnit sami fanoušci",
+      "url": "https://cc.cz/poslete-menta-do-afriky-bez-navigace-youtuber-chysta-film-jehoz-dej-mohou-zmenit-sami-fanousci/",
+      "description": "Youtuberův dokument má do kin dorazit v létě příštího roku. Přispěvatelé na Startovači budou moci hlasovat o úkolech, které posádka cestou splní. Článek Pošlete MenTa do Afriky bez navigace. YouTuber chystá film, jehož děj mohou změnit sami fanoušci se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Making cement in seconds just needs a really big microwave",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "description": "Approach can also recycle material from ground-up concrete.",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "description": "The beloved actor and two-time Oscar winner died at the age of 93.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "description": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Rozdíl mezi San Franciscem a Prahou není devět hodin, ale devět měsíců, říká startupová ambasadorka",
+      "url": "https://cc.cz/rozdil-mezi-san-franciscem-a-prahou-neni-devet-hodin-ale-devet-mesicu-rika-startupova-ambasadorka/",
+      "description": "Šéfka European Startup Embassy Vladimíra Činčurová pomáhá zakladatelům překlenout rozdíly mezi Evropou a Spojenými státy. Článek Rozdíl mezi San Franciscem a Prahou není devět hodin, ale devět měsíců, říká startupová ambasadorka se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
+    },
+    {
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "description": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "description": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "description": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "V Česku chce stavět mrakodrapy, v Americe prorazit s AI. Jednu věž teď chystá v Ústí pro Knihy Dobrovský",
+      "url": "https://cc.cz/v-cesku-chce-stavet-mrakodrapy-v-americe-prorazit-s-ai-jednu-vez-ted-chysta-v-usti-pro-knihy-dobrovsky/",
+      "description": "Navrhovat domy mu už nestačí, chce je také sám stavět. Dan Merta postupně rozšiřuje své podnikání a v Humpolci oživuje někdejší rodinné dílny. Článek V Česku chce stavět mrakodrapy, v Americe prorazit s AI. Jednu věž teď chystá v Ústí pro Knihy Dobrovský se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "description": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "description": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "description": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     }
   ],
   "curiosity": {
-    "title": "Google will allow you to opt out of AI training without losing your search history",
-    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+    "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+    "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+    "description": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
     "source": "The Verge",
     "language": "en",
-    "category": "AI",
-    "workSignal": "Watch for a concrete workflow you could automate or improve."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   }
 }
