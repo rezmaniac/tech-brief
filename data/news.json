@@ -1,136 +1,46 @@
 {
-  "generatedAt": "2026-12-03T06:02:02.345402+00:00",
+  "generatedAt": "2026-12-04T14:11:45.327376+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Here's what we know about China's recent test of a space weapon",
-    "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-    "description": "The test unfolded several hundred miles above Earth in late October.",
+    "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+    "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+    "description": "Help yourself to prizes by helping us raise money for good causes.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "Hardware",
+    "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
   },
   "stories": [
     {
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "description": "The test unfolded several hundred miles above Earth in late October.",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "description": "Help yourself to prizes by helping us raise money for good causes.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-      "description": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Startups",
-      "workSignal": "A signal about tools, vendors, or shifts in the market."
-    },
-    {
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "description": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Security",
-      "workSignal": "Useful context for safer tools, dependencies, or processes."
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Pošlete MenTa do Afriky bez navigace. YouTuber chystá film, jehož děj mohou změnit sami fanoušci",
-      "url": "https://cc.cz/poslete-menta-do-afriky-bez-navigace-youtuber-chysta-film-jehoz-dej-mohou-zmenit-sami-fanousci/",
-      "description": "Youtuberův dokument má do kin dorazit v létě příštího roku. Přispěvatelé na Startovači budou moci hlasovat o úkolech, které posádka cestou splní. Článek Pošlete MenTa do Afriky bez navigace. YouTuber chystá film, jehož děj mohou změnit sami fanoušci se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Our 24 favorite Michael Caine performances",
-      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "description": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "description": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Rozdíl mezi San Franciscem a Prahou není devět hodin, ale devět měsíců, říká startupová ambasadorka",
-      "url": "https://cc.cz/rozdil-mezi-san-franciscem-a-prahou-neni-devet-hodin-ale-devet-mesicu-rika-startupova-ambasadorka/",
-      "description": "Šéfka European Startup Embassy Vladimíra Činčurová pomáhá zakladatelům překlenout rozdíly mezi Evropou a Spojenými státy. Článek Rozdíl mezi San Franciscem a Prahou není devět hodin, ale devět měsíců, říká startupová ambasadorka se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Startups",
-      "workSignal": "A signal about tools, vendors, or shifts in the market."
-    },
-    {
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "description": "The EPA said all of its data also shows no evidence of lead deposition.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "description": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The iPhone Duo might have more hinge issues",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "description": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "description": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",
       "source": "The Verge",
       "language": "en",
       "category": "Hardware",
       "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,49 +48,139 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "V Česku chce stavět mrakodrapy, v Americe prorazit s AI. Jednu věž teď chystá v Ústí pro Knihy Dobrovský",
-      "url": "https://cc.cz/v-cesku-chce-stavet-mrakodrapy-v-americe-prorazit-s-ai-jednu-vez-ted-chysta-v-usti-pro-knihy-dobrovsky/",
-      "description": "Navrhovat domy mu už nestačí, chce je také sám stavět. Dan Merta postupně rozšiřuje své podnikání a v Humpolci oživuje někdejší rodinné dílny. Článek V Česku chce stavět mrakodrapy, v Americe prorazit s AI. Jednu věž teď chystá v Ústí pro Knihy Dobrovský se nejdříve objevil na CzechCrunch .",
+      "title": "Posprejujte si vagon a projeďte se skutečnou rychlostí. Český web ukazuje metro tak, jak ho neznáte",
+      "url": "https://cc.cz/posprejujte-si-vagon-a-projedte-se-skutecnou-rychlosti-cesky-web-ukazuje-metro-tak-jak-ho-neznate/",
+      "description": "Začalo to jako večerní experiment proti záplavě odfláknutých výtvorů z AI. Výsledkem je projekt Metroskop, který už pohltil přes čtyřicet tisíc lidí. Článek Posprejujte si vagon a projeďte se skutečnou rychlostí. Český web ukazuje metro tak, jak ho neznáte se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "description": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "description": "Preparing for quantum-safe encryption means securing today's systems.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "description": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "description": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Matuška otevírá nový podnik. Kombinuje kavárnu a irskou hospodu, čeká vás Guinness i živá muzika",
+      "url": "https://cc.cz/matuska-otevira-novy-podnik-kombinuje-kavarnu-a-irskou-hospodu-date-si-v-nem-guinness-i-zivou-muziku/",
+      "description": "V Lucerně zahajuje svůj provoz Stereo Matuška – podnik, který kombinuje denní a noční režim, kávu a pivo a taky vinyly a živou hudbu. Článek Matuška otevírá nový podnik. Kombinuje kavárnu a irskou hospodu, čeká vás Guinness i živá muzika se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "description": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "description": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Tady Bohuš vyhazoval vrchního. Slavný brněnský hotel se za stovky milionů promění v pětihvězdu",
+      "url": "https://cc.cz/tady-bohus-vyhazoval-vrchniho-slavny-brnensky-hotel-se-za-stovky-milionu-promeni-v-petihvezdu/",
+      "description": "Více než stoletý hotel Slavia nabídne 87 pokojů, střešní terasu s výhledem na Špilberk a veřejnosti zpřístupní část historického podzemí. Článek Tady Bohuš vyhazoval vrchního. Slavný brněnský hotel se za stovky milionů promění v pětihvězdu se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "description": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     }
   ],
   "curiosity": {
-    "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-    "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-    "description": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
     "source": "The Verge",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   }
 }
