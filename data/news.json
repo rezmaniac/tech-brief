@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-04T14:11:45.327376+00:00",
+  "generatedAt": "2026-12-05T15:01:39.527826+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-    "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-    "description": "Help yourself to prizes by helping us raise money for good causes.",
+    "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Hardware",
-    "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   },
   "stories": [
     {
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "description": "Help yourself to prizes by helping us raise money for good causes.",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "source": "TechCrunch",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The Kindle is finally a great gadget",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "description": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,44 +48,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Posprejujte si vagon a projeďte se skutečnou rychlostí. Český web ukazuje metro tak, jak ho neznáte",
-      "url": "https://cc.cz/posprejujte-si-vagon-a-projedte-se-skutecnou-rychlosti-cesky-web-ukazuje-metro-tak-jak-ho-neznate/",
-      "description": "Začalo to jako večerní experiment proti záplavě odfláknutých výtvorů z AI. Výsledkem je projekt Metroskop, který už pohltil přes čtyřicet tisíc lidí. Článek Posprejujte si vagon a projeďte se skutečnou rychlostí. Český web ukazuje metro tak, jak ho neznáte se nejdříve objevil na CzechCrunch .",
+      "title": "Navrhla místo, kde by se ze starého oblečení šilo nové. Mladé Češce to vyneslo stáž u slavného architekta",
+      "url": "https://cc.cz/navrhla-misto-kde-by-se-ze-stareho-obleceni-silo-nove-mlade-cesce-to-vyneslo-staz-u-slavneho-architekta/",
+      "description": "Absolventka pražského ČVUT ve své diplomové práci propojila textilní dílny s výstavními prostory, ateliéry i sociálním bydlením. Článek Navrhla místo, kde by se ze starého oblečení šilo nové. Mladé Češce to vyneslo stáž u slavného architekta se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "description": "Preparing for quantum-safe encryption means securing today's systems.",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "description": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]",
+      "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Security",
-      "workSignal": "Useful context for safer tools, dependencies, or processes."
-    },
-    {
-      "title": "Why Aren't We Working Less?",
-      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,94 +93,94 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Matuška otevírá nový podnik. Kombinuje kavárnu a irskou hospodu, čeká vás Guinness i živá muzika",
-      "url": "https://cc.cz/matuska-otevira-novy-podnik-kombinuje-kavarnu-a-irskou-hospodu-date-si-v-nem-guinness-i-zivou-muziku/",
-      "description": "V Lucerně zahajuje svůj provoz Stereo Matuška – podnik, který kombinuje denní a noční režim, kávu a pivo a taky vinyly a živou hudbu. Článek Matuška otevírá nový podnik. Kombinuje kavárnu a irskou hospodu, čeká vás Guinness i živá muzika se nejdříve objevil na CzechCrunch .",
+      "title": "Váží polovinu Leopardu, ráži kanónu má stejnou. CSG na Slovensku poprvé ukázala v terénu tank Karpat",
+      "url": "https://cc.cz/vazi-polovinu-leopardu-razi-kanonu-ma-stejnou-csg-na-slovensku-poprve-ukazala-v-terenu-tank-karpat/",
+      "description": "Střední tank od CSG, turecké FNSS a italské firmy Leonardo poprvé předvedl jízdu i střelbu. Vyrábět se má v Trenčíně. Článek Váží polovinu Leopardu, ráži kanónu má stejnou. CSG na Slovensku poprvé ukázala v terénu tank Karpat se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "description": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "description": "LA used 100+ people and 2 helicopters in search for man.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
       "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "description": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
-      "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Tady Bohuš vyhazoval vrchního. Slavný brněnský hotel se za stovky milionů promění v pětihvězdu",
-      "url": "https://cc.cz/tady-bohus-vyhazoval-vrchniho-slavny-brnensky-hotel-se-za-stovky-milionu-promeni-v-petihvezdu/",
-      "description": "Více než stoletý hotel Slavia nabídne 87 pokojů, střešní terasu s výhledem na Špilberk a veřejnosti zpřístupní část historického podzemí. Článek Tady Bohuš vyhazoval vrchního. Slavný brněnský hotel se za stovky milionů promění v pětihvězdu se nejdříve objevil na CzechCrunch .",
+      "title": "Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé",
+      "url": "https://cc.cz/starala-se-o-krokodyly-dnes-vozi-zlato-ze-svetovych-cukrarskych-soutezi-za-dorty-co-vypadaji-jako-zive/",
+      "description": "Lucie Charvátová roky pracovala v zoo u plazů všeho druhu, ale pak se rozhodla splnit si svůj sen stát se cukrářkou. Teď patří mezi nejlepší u nás. Článek Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "description": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Hardware",
       "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     }
   ],
   "curiosity": {
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-    "source": "The Verge",
-    "language": "en",
-    "category": "AI",
-    "workSignal": "Watch for a concrete workflow you could automate or improve."
+    "title": "Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé",
+    "url": "https://cc.cz/starala-se-o-krokodyly-dnes-vozi-zlato-ze-svetovych-cukrarskych-soutezi-za-dorty-co-vypadaji-jako-zive/",
+    "description": "Lucie Charvátová roky pracovala v zoo u plazů všeho druhu, ale pak se rozhodla splnit si svůj sen stát se cukrářkou. Teď patří mezi nejlepší u nás. Článek Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé se nejdříve objevil na CzechCrunch .",
+    "source": "CzechCrunch",
+    "language": "cs",
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   }
 }
