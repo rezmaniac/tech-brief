@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T15:01:39.527826+00:00",
+  "generatedAt": "2026-12-06T15:02:28.883258+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-    "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
@@ -12,7 +12,97 @@
   },
   "stories": [
     {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Na Netflixu objevili kouzlo malých domků. Pak si jeden postavili a rok v něm žili i s batoletem",
+      "url": "https://cc.cz/na-netflixu-objevili-kouzlo-malych-domku-pak-si-jeden-postavili-a-rok-v-nem-zili-i-s-batoletem/",
+      "description": "Chtěli být blíž přírodě a neutratit všechny peníze za bydlení. Manželé Dubští tak poznali výhody i limity života na 23 metrech čtverečních. Článek Na Netflixu objevili kouzlo malých domků. Pak si jeden postavili a rok v něm žili i s batoletem se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "description": "\"China appears to have done something the United States has not done.\"",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Volají přes ně Mercedes-Benz, Uber i Nokia. Slovenský CloudTalk teď posílá k telefonům AI agenty",
+      "url": "https://cc.cz/volaji-pres-ne-mercedes-benz-uber-i-nokia-slovensky-cloudtalk-ted-posila-k-telefonum-ai-agenty/",
+      "description": "Služby slovenského scaleupu využívá více než 7 500 firem včetně Nokie či DHL. Nyní přichází s AI hlasovými agenty, kteří hovory vyřizují sami. Článek Volají přes ně Mercedes-Benz, Uber i Nokia. Slovenský CloudTalk teď posílá k telefonům AI agenty se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "source": "Ars Technica",
@@ -21,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "description": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
     },
     {
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,13 +138,13 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Navrhla místo, kde by se ze starého oblečení šilo nové. Mladé Češce to vyneslo stáž u slavného architekta",
-      "url": "https://cc.cz/navrhla-misto-kde-by-se-ze-stareho-obleceni-silo-nove-mlade-cesce-to-vyneslo-staz-u-slavneho-architekta/",
-      "description": "Absolventka pražského ČVUT ve své diplomové práci propojila textilní dílny s výstavními prostory, ateliéry i sociálním bydlením. Článek Navrhla místo, kde by se ze starého oblečení šilo nové. Mladé Češce to vyneslo stáž u slavného architekta se nejdříve objevil na CzechCrunch .",
+      "title": "Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude",
+      "url": "https://cc.cz/plan-napise-drahy-model-praci-udela-levny-tom-krcha-popisuje-jak-u-ai-usetrit-a-proc-nestaci-claude/",
+      "description": "Zakladatel startupu Pen v podcastu Money Maker popisuje, jak skládá drahé a levné modely a proč budou služby potichu přecházet na ty levnější. Článek Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -66,121 +156,31 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "description": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Váží polovinu Leopardu, ráži kanónu má stejnou. CSG na Slovensku poprvé ukázala v terénu tank Karpat",
-      "url": "https://cc.cz/vazi-polovinu-leopardu-razi-kanonu-ma-stejnou-csg-na-slovensku-poprve-ukazala-v-terenu-tank-karpat/",
-      "description": "Střední tank od CSG, turecké FNSS a italské firmy Leonardo poprvé předvedl jízdu i střelbu. Vyrábět se má v Trenčíně. Článek Váží polovinu Leopardu, ráži kanónu má stejnou. CSG na Slovensku poprvé ukázala v terénu tank Karpat se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "description": "LA used 100+ people and 2 helicopters in search for man.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "description": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé",
-      "url": "https://cc.cz/starala-se-o-krokodyly-dnes-vozi-zlato-ze-svetovych-cukrarskych-soutezi-za-dorty-co-vypadaji-jako-zive/",
-      "description": "Lucie Charvátová roky pracovala v zoo u plazů všeho druhu, ale pak se rozhodla splnit si svůj sen stát se cukrářkou. Teď patří mezi nejlepší u nás. Článek Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     }
   ],
   "curiosity": {
-    "title": "Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé",
-    "url": "https://cc.cz/starala-se-o-krokodyly-dnes-vozi-zlato-ze-svetovych-cukrarskych-soutezi-za-dorty-co-vypadaji-jako-zive/",
-    "description": "Lucie Charvátová roky pracovala v zoo u plazů všeho druhu, ale pak se rozhodla splnit si svůj sen stát se cukrářkou. Teď patří mezi nejlepší u nás. Článek Starala se o krokodýly, dnes vozí zlato ze světových cukrářských soutěží. Za dorty, co vypadají jako živé se nejdříve objevil na CzechCrunch .",
+    "title": "Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude",
+    "url": "https://cc.cz/plan-napise-drahy-model-praci-udela-levny-tom-krcha-popisuje-jak-u-ai-usetrit-a-proc-nestaci-claude/",
+    "description": "Zakladatel startupu Pen v podcastu Money Maker popisuje, jak skládá drahé a levné modely a proč budou služby potichu přecházet na ty levnější. Článek Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude se nejdříve objevil na CzechCrunch .",
     "source": "CzechCrunch",
     "language": "cs",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   }
 }
