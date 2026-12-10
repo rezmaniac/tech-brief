@@ -1,183 +1,183 @@
 {
-  "generatedAt": "2026-12-09T19:50:35.418064+00:00",
+  "generatedAt": "2026-12-10T21:48:32.943444+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-    "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "Security",
+    "workSignal": "Useful context for safer tools, dependencies, or processes."
   },
   "stories": [
     {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
       "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "description": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "YouTube now shows different thumbnails to different people",
-      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-      "description": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" according to YouTube CEO Neal Mohan. \"Someone […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Z Ostravy budují stamilionový softwarový byznys. A mají plán, jak firmám ušetřit práci i zaměstnance",
-      "url": "https://cc.cz/z-ostravy-buduji-stamilionovy-softwarovy-byznys-a-maji-plan-jak-firmam-usetrit-praci-i-zamestnance/",
-      "description": "Třicet let učili lidi ovládat podnikový software, teď chtějí tento vztah obrátit. Technologie mají převzít část práce v továrnách i kancelářích. Článek Z Ostravy budují stamilionový softwarový byznys. A mají plán, jak firmám ušetřit práci i zaměstnance se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "description": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "description": "Anthropic is also releasing a curated page of public artifacts.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-      "description": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Konec krabic na patnáct let. Podnikový systém má být kolega s AI, který se učí, říká šéf Abry",
-      "url": "https://cc.cz/konec-krabic-na-patnact-let-podnikovy-system-ma-byt-kolega-s-ai-ktery-se-uci-rika-sef-abry/",
-      "description": "Česká firma Abra Software přestává prodávat licence a do svého systému pouští AI. Šéf Petr Havelka vysvětluje, jak ERP mění technologická revoluce. Článek Konec krabic na patnáct let. Podnikový systém má být kolega s AI, který se učí, říká šéf Abry se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "description": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-      "description": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Kéž by je zavedli ve všech kinech. Ve Slovanském domě mají nové speciální sedačky, tak jsme je vyzkoušeli",
-      "url": "https://cc.cz/kez-by-je-zavedli-ve-vsech-kinech-ve-slovanskem-dome-maji-nove-specialni-sedacky-tak-jsme-je-vyzkouseli/",
-      "description": "Multikino Cinema City Slovanský dům po rekonstrukci nabízí polohovatelné sedačky ve všech sálech. A taky burgery, koktejly či lepší plátno. Článek Kéž by je zavedli ve všech kinech. Ve Slovanském domě mají nové speciální sedačky, tak jsme je vyzkoušeli se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "description": "Review calls emissions an “indisputable danger to human health.”",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
-      "source": "The Verge",
       "language": "en",
       "category": "Security",
       "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+    },
+    {
+      "title": "Worst. Car Rental. Ever.",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Velkou nudu proměnili v sexy a strhující věc. Nenechte si ujít film o vzniku nejznámějšího bulváru světa",
+      "url": "https://cc.cz/velkou-nudu-promenili-v-sexy-a-strhujici-vec-nenechte-si-ujit-film-o-vzniku-nejznamejsiho-bulvaru-sveta/",
+      "description": "Do českých kin zamířil film Bulvár, který má odvázanou a zábavnou energii britské gangsterky, ale ve skutečnosti je o nudné věci. O novinách. Článek Velkou nudu proměnili v sexy a strhující věc. Nenechte si ujít film o vzniku nejznámějšího bulváru světa se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "description": "Panos Panay hints at smart glasses and various form factors.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "description": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "description": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Zásilkovna v Česku masivně investuje do Z-Boxů, přes které posílá Temu i Vinted. Zisk klesl na 214 milionů",
+      "url": "https://cc.cz/zasilkovna-v-cesku-masivne-investuje-do-z-boxu-pres-ktere-posila-temu-i-vinted-zisk-klesl-na-214-milionu/",
+      "description": "Zásilkovně spadl čistý zisk o více než dvě pětiny, platí za rozmach Z-Boxů. Skupina Packeta Jiřího Šmejce a CVC loni utržila 10,7 miliardy korun. Článek Zásilkovna v Česku masivně investuje do Z-Boxů, přes které posílá Temu i Vinted. Zisk klesl na 214 milionů se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "description": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "description": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Parta maturantů se dostala k prezidentu Pavlovi i youtuberovi se 40 miliony diváků. Díky vlastní videohře",
+      "url": "https://cc.cz/parta-maturantu-se-dostala-k-prezidentu-pavlovi-i-youtuberovi-se-40-miliony-divaku-diky-vlastni-videohre/",
+      "description": "Parta spolužáků ze střední školy vytvořila nečekaně populární hříčku Mourning Tide. Teď své dílo vylepšili a doufají, že uspějí na trhu. Článek Parta maturantů se dostala k prezidentu Pavlovi i youtuberovi se 40 miliony diváků. Díky vlastní videohře se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "description": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "description": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "description": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     }
   ],
   "curiosity": {
-    "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-    "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-    "description": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
+    "title": "The Verge’s 2026 holiday gift guide for moms",
+    "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+    "description": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]",
     "source": "The Verge",
     "language": "en",
     "category": "Dev",
