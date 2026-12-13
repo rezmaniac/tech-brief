@@ -1,16 +1,61 @@
 {
-  "generatedAt": "2026-12-12T21:25:44.470782+00:00",
+  "generatedAt": "2026-12-13T20:45:38.410505+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "For sale: Custom space program, ready to launch",
-    "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-    "description": "Countries no longer need a national space program. What does that mean for geopolitics?",
+    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+    "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "description": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   },
   "stories": [
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "description": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "description": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Příběhy týdne: Nápad na oživení stěn obchoďáků, hra, co vypadá jako z minulého století, a tuny červů",
+      "url": "https://cc.cz/pribehy-tydne-napad-na-oziveni-sten-obchodaku-hra-co-vypada-jako-z-minuleho-stoleti-a-tuny-cervu/",
+      "description": "Jako každou neděli vám přinášíme pravidelný přehled toho nejzajímavějšího, co jsme v končícím týdnu na CzechCrunchi napsali a natočili. Článek Příběhy týdne: Nápad na oživení stěn obchoďáků, hra, co vypadá jako z minulého století, a tuny červů se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
     {
       "title": "For sale: Custom space program, ready to launch",
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
@@ -21,26 +66,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Startups",
-      "workSignal": "A signal about tools, vendors, or shifts in the market."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "description": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Security",
-      "workSignal": "Useful context for safer tools, dependencies, or processes."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,9 +93,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Nejdřív pevnost v New Yorku, teď pyramida nad Temží. Americká banka chystá kolos za 88 miliard",
-      "url": "https://cc.cz/nejdriv-pevnost-v-new-yorku-ted-pyramida-nad-temzi-americka-banka-chysta-kolos-za-88-miliard/",
-      "description": "Projekt navazuje na nedávno otevřenou newyorskou centrálu. Šéf banky Jamie Dimon jím pokračuje ve své snaze dostat zaměstnance zpět do kanceláří. Článek Nejdřív pevnost v New Yorku, teď pyramida nad Temží. Americká banka chystá kolos za 88 miliard se nejdříve objevil na CzechCrunch .",
+      "title": "Nová BMW už i v Česku umí jezdit sama a za třetinu ceny proti Tesle. Bohužel toho i třetinu svedou",
+      "url": "https://cc.cz/nova-bmw-uz-i-v-cesku-umi-jezdit-sama-a-za-tretinu-ceny-proti-tesle-bohuzel-toho-i-tretinu-svedou/",
+      "description": "Noví bavoráci nabízí jízdu bez rukou na volantu po dálnicích za 875 korun měsíčně. Tesla chce skoro trojnásobek, umí ale i město. Článek Nová BMW už i v Česku umí jezdit sama a za třetinu ceny proti Tesle. Bohužel toho i třetinu svedou se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -66,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "description": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "description": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+      "title": "My favorite albums of 2026",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "description": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,9 +138,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Na začátku mu nevěřili, a tak rozdával džíny kolemjdoucím. Dnes jeho značka vydělává 700 milionů korun",
-      "url": "https://cc.cz/na-zacatku-mu-neverili-a-tak-rozdaval-dziny-kolemjdoucim-dnes-jeho-znacka-vydelava-700-milionu-korun/",
-      "description": "Stockholmská značka Acne Studios patří mezi nejlepší příklady experimentálního módního minimalismu. Takovému úspěchu ale zpočátku nic nenasvědčovalo. Článek Na začátku mu nevěřili, a tak rozdával džíny kolemjdoucím. Dnes jeho značka vydělává 700 milionů korun se nejdříve objevil na CzechCrunch .",
+      "title": "Méně slibů, víc měření. Pilulka s agenturou Hustle obrací marketing zdraví na sociálních sítích",
+      "url": "https://cc.cz/mene-slibu-vic-mereni-pilulka-s-agenturou-hustle-obraci-marketing-zdravi-na-socialnich-sitich/",
+      "description": "Inspirace ze sítí je dobrý začátek, rozhodnutí o zdraví ale potřebuje i vlastní data. Pilulka s agenturou Hustle proto mění komunikaci doplňků. Článek Méně slibů, víc měření. Pilulka s agenturou Hustle obrací marketing zdraví na sociálních sítích se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -111,63 +156,18 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-      "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Prodávala paliva, pak prošla ročním tréninkem u grilu a hranolek. Dnes má deset restaurací McDonald’s",
-      "url": "https://cc.cz/prodavala-paliva-pak-prosla-rocnim-treninkem-u-grilu-a-hranolek-dnes-ma-deset-restauraci-mcdonalds/",
-      "description": "Kamila Kleiblová vstoupila do gastra v roce 2000 bez zkušeností. Dnes ukazuje, jak v Česku funguje jeden z nejpropracovanějších franšízových systémů. Článek Prodávala paliva, pak prošla ročním tréninkem u grilu a hranolek. Dnes má deset restaurací McDonald’s se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "description": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Ledger tells Taproot users to move funds",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "description": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,11 +175,11 @@
     }
   ],
   "curiosity": {
-    "title": "Prodávala paliva, pak prošla ročním tréninkem u grilu a hranolek. Dnes má deset restaurací McDonald’s",
-    "url": "https://cc.cz/prodavala-paliva-pak-prosla-rocnim-treninkem-u-grilu-a-hranolek-dnes-ma-deset-restauraci-mcdonalds/",
-    "description": "Kamila Kleiblová vstoupila do gastra v roce 2000 bez zkušeností. Dnes ukazuje, jak v Česku funguje jeden z nejpropracovanějších franšízových systémů. Článek Prodávala paliva, pak prošla ročním tréninkem u grilu a hranolek. Dnes má deset restaurací McDonald’s se nejdříve objevil na CzechCrunch .",
-    "source": "CzechCrunch",
-    "language": "cs",
+    "title": "Sega wants players to vote on what franchise to bring back in 2027",
+    "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+    "description": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+    "source": "The Verge",
+    "language": "en",
     "category": "Dev",
     "workSignal": "Potential engineering or developer-productivity takeaway."
   }
