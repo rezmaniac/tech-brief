@@ -1,91 +1,46 @@
 {
-  "generatedAt": "2026-12-13T20:45:38.410505+00:00",
+  "generatedAt": "2026-12-15T00:11:34.506256+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-    "description": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "description": "The NemesIIS fallout is still very much in play.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "AI",
-    "workSignal": "Watch for a concrete workflow you could automate or improve."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   },
   "stories": [
     {
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "description": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "description": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Příběhy týdne: Nápad na oživení stěn obchoďáků, hra, co vypadá jako z minulého století, a tuny červů",
-      "url": "https://cc.cz/pribehy-tydne-napad-na-oziveni-sten-obchodaku-hra-co-vypada-jako-z-minuleho-stoleti-a-tuny-cervu/",
-      "description": "Jako každou neděli vám přinášíme pravidelný přehled toho nejzajímavějšího, co jsme v končícím týdnu na CzechCrunchi napsali a natočili. Článek Příběhy týdne: Nápad na oživení stěn obchoďáků, hra, co vypadá jako z minulého století, a tuny červů se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "description": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "description": "The NemesIIS fallout is still very much in play.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "description": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "description": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,44 +48,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Nová BMW už i v Česku umí jezdit sama a za třetinu ceny proti Tesle. Bohužel toho i třetinu svedou",
-      "url": "https://cc.cz/nova-bmw-uz-i-v-cesku-umi-jezdit-sama-a-za-tretinu-ceny-proti-tesle-bohuzel-toho-i-tretinu-svedou/",
-      "description": "Noví bavoráci nabízí jízdu bez rukou na volantu po dálnicích za 875 korun měsíčně. Tesla chce skoro trojnásobek, umí ale i město. Článek Nová BMW už i v Česku umí jezdit sama a za třetinu ceny proti Tesle. Bohužel toho i třetinu svedou se nejdříve objevil na CzechCrunch .",
+      "title": "Od azbestu a dálničních nádrží k Viktorce. Kdo je Jiří Smrž, nový většinový majitel fotbalového Žižkova",
+      "url": "https://cc.cz/od-azbestu-a-dalnicnich-nadrzi-k-viktorce-kdo-je-jiri-smrz-novy-vetsinovy-majitel-fotbaloveho-zizkova/",
+      "description": "Jiří Smrž kdysi dovedl Táborsko z krajské 1.A třídy do druhé ligy. Teď chce zachránit zadluženou Viktorku, kterou již roky podporuje. Článek Od azbestu a dálničních nádrží k Viktorce. Kdo je Jiří Smrž, nový většinový majitel fotbalového Žižkova se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "description": "95,000 pages: A transcription odyssey.",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "description": "\"The booster is meant to land with tiny residuals.\"",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "description": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "description": "Perplexity's pivot to enterprise AI is working.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Hardware",
-      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "My favorite albums of 2026",
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "description": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,36 +93,81 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Méně slibů, víc měření. Pilulka s agenturou Hustle obrací marketing zdraví na sociálních sítích",
-      "url": "https://cc.cz/mene-slibu-vic-mereni-pilulka-s-agenturou-hustle-obraci-marketing-zdravi-na-socialnich-sitich/",
-      "description": "Inspirace ze sítí je dobrý začátek, rozhodnutí o zdraví ale potřebuje i vlastní data. Pilulka s agenturou Hustle proto mění komunikaci doplňků. Článek Méně slibů, víc měření. Pilulka s agenturou Hustle obrací marketing zdraví na sociálních sítích se nejdříve objevil na CzechCrunch .",
+      "title": "Třetí Duna je nejslabší. Na pohled vás uchvátí, velkolepé vyvrcholení epického sci-fi ale nečekejte",
+      "url": "https://cc.cz/treti-duna-je-nejslabsi-na-pohled-vas-uchvati-velkolepe-vyvrcholeni-epickeho-sci-fi-ale-necekejte/",
+      "description": "Duna: Část třetí je úžasné sci-fi, které chcete vidět na velkém plátně a se skvělým zvukem. Ale ze tří filmů Denise Villeneuvea je nejméně vyvážená. Článek Třetí Duna je nejslabší. Na pohled vás uchvátí, velkolepé vyvrcholení epického sci-fi ale nečekejte se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "description": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "description": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "description": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Influencerku Bé Hà Nguyen sleduje 1,5 milionu lidí. Vlastní šperky Vàng jí už vydělávají stejně jako sítě",
+      "url": "https://cc.cz/influencerku-be-ha-nguyen-sleduje-15-milionu-lidi-vlastni-sperky-vang-ji-uz-vydelavaji-stejne-jako-site/",
+      "description": "Devětadvacetiletá Bé Hà Nguyen mluvila na konferenci Money Maker o tom, proč jí nestačily sítě i proč na poslední chvíli škrtla nový byznys. Článek Influencerku Bé Hà Nguyen sleduje 1,5 milionu lidí. Vlastní šperky Vàng jí už vydělávají stejně jako sítě se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "description": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,9 +175,9 @@
     }
   ],
   "curiosity": {
-    "title": "Sega wants players to vote on what franchise to bring back in 2027",
-    "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-    "description": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+    "title": "One label is about to change how you shop online",
+    "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+    "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
     "source": "The Verge",
     "language": "en",
     "category": "Dev",
