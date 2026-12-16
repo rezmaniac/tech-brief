@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-15T00:11:34.506256+00:00",
+  "generatedAt": "2026-12-16T01:49:06.440309+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-    "description": "The NemesIIS fallout is still very much in play.",
+    "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+    "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+    "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "Startups",
+    "workSignal": "A signal about tools, vendors, or shifts in the market."
   },
   "stories": [
     {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "description": "The NemesIIS fallout is still very much in play.",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
     },
     {
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "description": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "description": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
       "source": "TechCrunch",
+      "language": "en",
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
+    },
+    {
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "description": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+      "source": "The Verge",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,44 +48,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Od azbestu a dálničních nádrží k Viktorce. Kdo je Jiří Smrž, nový většinový majitel fotbalového Žižkova",
-      "url": "https://cc.cz/od-azbestu-a-dalnicnich-nadrzi-k-viktorce-kdo-je-jiri-smrz-novy-vetsinovy-majitel-fotbaloveho-zizkova/",
-      "description": "Jiří Smrž kdysi dovedl Táborsko z krajské 1.A třídy do druhé ligy. Teď chce zachránit zadluženou Viktorku, kterou již roky podporuje. Článek Od azbestu a dálničních nádrží k Viktorce. Kdo je Jiří Smrž, nový většinový majitel fotbalového Žižkova se nejdříve objevil na CzechCrunch .",
+      "title": "Avengers jsou lepší než Duna. Robert Downey Jr. je skvělý záporák, nebojí se temnoty ani velkých zvratů",
+      "url": "https://cc.cz/avengers-jsou-lepsi-nez-duna-robert-downey-jr-je-skvely-zaporak-neboji-se-temnoty-ani-velkych-zvratu/",
+      "description": "Marvelovská novinka dobře ví, co je zač. Komiksová, hollywoodská, popcornová zábava. Napravuje chyby Marvelu posledních let a přidává dost napětí. Článek Avengers jsou lepší než Duna. Robert Downey Jr. je skvělý záporák, nebojí se temnoty ani velkých zvratů se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "description": "\"The booster is meant to land with tiny residuals.\"",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "description": "Cases of the parasitic flies have tripled since the start of November.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "description": "Perplexity's pivot to enterprise AI is working.",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "description": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,44 +93,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Třetí Duna je nejslabší. Na pohled vás uchvátí, velkolepé vyvrcholení epického sci-fi ale nečekejte",
-      "url": "https://cc.cz/treti-duna-je-nejslabsi-na-pohled-vas-uchvati-velkolepe-vyvrcholeni-epickeho-sci-fi-ale-necekejte/",
-      "description": "Duna: Část třetí je úžasné sci-fi, které chcete vidět na velkém plátně a se skvělým zvukem. Ale ze tří filmů Denise Villeneuvea je nejméně vyvážená. Článek Třetí Duna je nejslabší. Na pohled vás uchvátí, velkolepé vyvrcholení epického sci-fi ale nečekejte se nejdříve objevil na CzechCrunch .",
+      "title": "Nejdřív se jim smáli, teď jsou hitem. Německé značce bot se to ale nelíbí, a tak omezuje prodeje",
+      "url": "https://cc.cz/nejdriv-se-jim-smali-ted-jsou-hitem-nemecke-znacce-bot-se-to-ale-nelibi-a-tak-omezuje-prodeje/",
+      "description": "Od vysmívaných ortopedických sandálů z německé dílny až po virální fenomén. Teď ale vedení Birkenstocku čelí nezvyklému problému. Článek Nejdřív se jim smáli, teď jsou hitem. Německé značce bot se to ale nelíbí, a tak omezuje prodeje se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "description": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "description": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save […]",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "description": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,47 +138,47 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Influencerku Bé Hà Nguyen sleduje 1,5 milionu lidí. Vlastní šperky Vàng jí už vydělávají stejně jako sítě",
-      "url": "https://cc.cz/influencerku-be-ha-nguyen-sleduje-15-milionu-lidi-vlastni-sperky-vang-ji-uz-vydelavaji-stejne-jako-site/",
-      "description": "Devětadvacetiletá Bé Hà Nguyen mluvila na konferenci Money Maker o tom, proč jí nestačily sítě i proč na poslední chvíli škrtla nový byznys. Článek Influencerku Bé Hà Nguyen sleduje 1,5 milionu lidí. Vlastní šperky Vàng jí už vydělávají stejně jako sítě se nejdříve objevil na CzechCrunch .",
+      "title": "Ještě v květnu si je pochvalovala, teď je z chodníků stahuje. Foodora končí s doručováním pomocí robotů",
+      "url": "https://cc.cz/jeste-v-kvetnu-si-je-pochvalovala-ted-je-z-chodniku-stahuje-foodora-konci-s-dorucovanim-pomoci-robotu/",
+      "description": "„Ekonomicky to bez vyšší poptávky nedává smysl,“ komentuje rozhodnutí ředitel Adam Kolesa. „Nikdo roboty neunesl,“ pochvaluje si. Článek Ještě v květnu si je pochvalovala, teď je z chodníků stahuje. Foodora končí s doručováním pomocí robotů se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "description": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "One label is about to change how you shop online",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "description": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     }
   ],
   "curiosity": {
-    "title": "One label is about to change how you shop online",
-    "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-    "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
-    "source": "The Verge",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "description": "Comments",
+    "source": "Hacker News",
     "language": "en",
     "category": "Dev",
     "workSignal": "Potential engineering or developer-productivity takeaway."
