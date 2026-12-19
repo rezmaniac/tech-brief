@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-18T11:52:46.508329+00:00",
+  "generatedAt": "2026-12-19T11:22:01.114530+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "description": "OpenAI canceled plans to unveil the gadget this year.",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+    "description": "During recycling, the carbon dioxide gets captured into a mineral.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "AI",
-    "workSignal": "Watch for a concrete workflow you could automate or improve."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   },
   "stories": [
     {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "description": "OpenAI canceled plans to unveil the gadget this year.",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "description": "During recycling, the carbon dioxide gets captured into a mineral.",
       "source": "Ars Technica",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,44 +48,44 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Tipy na dárky pro milovníky sportu a longevity: Galaxy Watch9, poukaz na zubní péči i otužovací neopren",
-      "url": "https://cc.cz/tipy-na-darky-pro-milovniky-sportu-a-longevity-galaxy-watch9-poukaz-na-zubni-peci-i-otuzovaci-neopren/",
-      "description": "Vybrali jsme pět dárků pro aktivní životní styl a dlouhověkost: od neoprenových ponožek do ledové vody až po mapy na zápěstí. Článek Tipy na dárky pro milovníky sportu a longevity: Galaxy Watch9, poukaz na zubní péči i otužovací neopren se nejdříve objevil na CzechCrunch .",
+      "title": "Osmdesátková esence jako symbol Vánoc? Jak píseň stará 42 let vydělává desítky milionů a boří hitparády",
+      "url": "https://cc.cz/osmdesatkova-esence-jako-symbol-vanoc-jak-pisen-stara-42-let-vydelava-desitky-milionu-a-bori-hitparady/",
+      "description": "George Michael nahrál Last Christmas v roce 1984 sám. Teď zase vede světový žebříček Billboardu a švýcarská vesnice z videoklipu dodnes vydělává. Článek Osmdesátková esence jako symbol Vánoc? Jak píseň stará 42 let vydělává desítky milionů a boří hitparády se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "description": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "description": "The dire wolf story is coming apart.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,81 +93,81 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Čeští investoři kupují své největší rakouské nákupní centrum. Za 1,5 miliardy od bývalých majitelů Palladia",
-      "url": "https://cc.cz/cesti-investori-kupuji-sve-nejvetsi-rakouske-nakupni-centrum-za-15-miliardy-od-byvalych-majitelu-palladia/",
-      "description": "Skupina ZDR Investments kupuje od německé Union Investment rakouský retail park Hatric s 38 nájemci ve Štýrsku. Článek Čeští investoři kupují své největší rakouské nákupní centrum. Za 1,5 miliardy od bývalých majitelů Palladia se nejdříve objevil na CzechCrunch .",
+      "title": "Začínali s punkovou kapelou ve vesnické hospodě, dnes dělají milionové eventy pro Microsoft či Porsche",
+      "url": "https://cc.cz/zacinali-s-punkovou-kapelou-ve-vesnicke-hospode-dnes-delaji-milionove-eventy-pro-microsoft-ci-porsche/",
+      "description": "Lukáš Kurkin a Radek Féneš začínali se dvěma reprobednami. Dnes s LK Production odbaví stovky akcí ročně i pro největší hráče českého byznysu. Článek Začínali s punkovou kapelou ve vesnické hospodě, dnes dělají milionové eventy pro Microsoft či Porsche se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "description": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
     },
     {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Terminál už není jen doplněk u pokladny. Malým firmám zvedá tržby i důvěru v očích poloviny Čechů",
-      "url": "https://cc.cz/terminal-uz-neni-jen-doplnek-u-pokladny-malym-firmam-zveda-trzby-i-duveru-v-ocich-poloviny-cechu/",
-      "description": "Polovina plateb kartou v Česku nepřesahuje 800 korun. Terminál teď mohou firmy vyzkoušet na půl roku zdarma díky programu Česko platí kartou. Článek Terminál už není jen doplněk u pokladny. Malým firmám zvedá tržby i důvěru v očích poloviny Čechů se nejdříve objevil na CzechCrunch .",
+      "title": "Humanoid v hidžábu i robotický dinosaurus. Takhle vypadá budoucnost podle největší tech akce světa",
+      "url": "https://cc.cz/humanoid-v-hidzabu-i-roboticky-dinosaurus-takhle-vypada-budoucnost-podle-nejvetsi-tech-akce-sveta/",
+      "description": "Dubaj chce do roku 2032 dvě stě tisíc robotů. Na veletrhu Gitex se ženili, nechávali se hladit a slibovali, že jednou vyrazí do nemocnic i do ulic. Článek Humanoid v hidžábu i robotický dinosaurus. Takhle vypadá budoucnost podle největší tech akce světa se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
       "source": "Ars Technica",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
+    },
+    {
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,10 +175,10 @@
     }
   ],
   "curiosity": {
-    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-    "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
-    "source": "The Verge",
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
     "workSignal": "Potential engineering or developer-productivity takeaway."
