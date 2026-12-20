@@ -1,16 +1,106 @@
 {
-  "generatedAt": "2026-12-19T11:22:01.114530+00:00",
+  "generatedAt": "2026-12-20T11:29:03.900895+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-    "description": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
     "workSignal": "Potential engineering or developer-productivity takeaway."
   },
   "stories": [
+    {
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "description": "NYC passed a separate ban on December 12.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Na počítači má hry za milion, za rok jich vydělá i 22. Moje práce je ale i toxická, říká youtuber",
+      "url": "https://cc.cz/na-pocitaci-ma-hry-za-milion-za-rok-jich-vydela-i-22-moje-prace-je-ale-i-toxicka-rika-youtuber/",
+      "description": "Zatímco mu fanoušci z dobré vůle posílají peníze, on je prosí, ať to nepřehánějí. Radek Starý se rozpovídal o chudobě, kasinu i nekončící práci. Článek Na počítači má hry za milion, za rok jich vydělá i 22. Moje práce je ale i toxická, říká youtuber se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Ze zámečku za šejky. Česká síť klinik FutureLife rozjela v Abú Dhabí byznys s tamní královskou rodinou",
+      "url": "https://cc.cz/ze-zamecku-za-sejky-ceska-sit-klinik-futurelife-rozjela-v-abu-dhabi-byznys-s-kralovskou-rodinou/",
+      "description": "Šéf skupiny Hartenberg Jozef Janov v podcastu Money Maker popsal, jak síť FutureLife otevřela kliniku v Abú Dhabí. Článek Ze zámečku za šejky. Česká síť klinik FutureLife rozjela v Abú Dhabí byznys s tamní královskou rodinou se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
     {
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
@@ -21,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,9 +138,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Osmdesátková esence jako symbol Vánoc? Jak píseň stará 42 let vydělává desítky milionů a boří hitparády",
-      "url": "https://cc.cz/osmdesatkova-esence-jako-symbol-vanoc-jak-pisen-stara-42-let-vydelava-desitky-milionu-a-bori-hitparady/",
-      "description": "George Michael nahrál Last Christmas v roce 1984 sám. Teď zase vede světový žebříček Billboardu a švýcarská vesnice z videoklipu dodnes vydělává. Článek Osmdesátková esence jako symbol Vánoc? Jak píseň stará 42 let vydělává desítky milionů a boří hitparády se nejdříve objevil na CzechCrunch .",
+      "title": "Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby",
+      "url": "https://cc.cz/nema-v-googlu-zadnou-funkci-a-presto-ho-ridi-spoluzakladatel-sergey-brin-se-vratil-a-obraci-obra-narubysergey-brin-nema-v-googlu-funkci-a-presto-ho-ridi/",
+      "description": "Brinovi lidé tvrdí, že prosekal byrokracii a vrátil Gemini na špičku. Kritici mluví o toxickém prostředí, akcie jsou dole o třetinu. Článek Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -66,121 +156,31 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "What Colossal didn’t say about its dire wolves",
-      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "description": "The dire wolf story is coming apart.",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
       "source": "The Verge",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Začínali s punkovou kapelou ve vesnické hospodě, dnes dělají milionové eventy pro Microsoft či Porsche",
-      "url": "https://cc.cz/zacinali-s-punkovou-kapelou-ve-vesnicke-hospode-dnes-delaji-milionove-eventy-pro-microsoft-ci-porsche/",
-      "description": "Lukáš Kurkin a Radek Féneš začínali se dvěma reprobednami. Dnes s LK Production odbaví stovky akcí ročně i pro největší hráče českého byznysu. Článek Začínali s punkovou kapelou ve vesnické hospodě, dnes dělají milionové eventy pro Microsoft či Porsche se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Security",
-      "workSignal": "Useful context for safer tools, dependencies, or processes."
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Humanoid v hidžábu i robotický dinosaurus. Takhle vypadá budoucnost podle největší tech akce světa",
-      "url": "https://cc.cz/humanoid-v-hidzabu-i-roboticky-dinosaurus-takhle-vypada-budoucnost-podle-nejvetsi-tech-akce-sveta/",
-      "description": "Dubaj chce do roku 2032 dvě stě tisíc robotů. Na veletrhu Gitex se ženili, nechávali se hladit a slibovali, že jednou vyrazí do nemocnic i do ulic. Článek Humanoid v hidžábu i robotický dinosaurus. Takhle vypadá budoucnost podle největší tech akce světa se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Startups",
-      "workSignal": "A signal about tools, vendors, or shifts in the market."
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
     }
   ],
   "curiosity": {
-    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-    "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-    "source": "Ars Technica",
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+    "source": "The Verge",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   }
 }
