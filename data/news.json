@@ -1,16 +1,106 @@
 {
-  "generatedAt": "2026-12-20T11:29:03.900895+00:00",
+  "generatedAt": "2026-12-21T13:59:22.457385+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-    "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-    "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
     "source": "Ars Technica",
     "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   },
   "stories": [
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Tipy na jiné dárky pro milovníky jídla: sešit, co vás naučí vařit, kabelka na víno a film, kterým se projíte",
+      "url": "https://cc.cz/tipy-na-jine-darky-pro-milovniky-jidla-sesit-co-vas-nauci-varit-kabelka-na-vino-a-film-kterym-se-projite/",
+      "description": "Máte v okolí někoho, kdo nedá dopustit na dobré jídlo a pití? A už má kabelku na šumivé víno a dvě skleničky nebo lístek na film, kde se jí s herci? Článek Tipy na jiné dárky pro milovníky jídla: sešit, co vás naučí vařit, kabelka na víno a film, kterým se projíte se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "description": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "description": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance says the Warcraft series will build […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku",
+      "url": "https://cc.cz/anthropic-pohori-jako-aerolinky-znamy-kritik-umele-inteligence-rozcupoval-i-altmana-a-burzovni-horecku/",
+      "description": "Akcie Anthropicu letí vzhůru. Americký expert Gary Marcus přesto tvrdí, že se AI společnosti spálí tak, jako se dřív spálily ty letecké. Článek Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
     {
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
@@ -21,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "description": "NYC passed a separate ban on December 12.",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "description": "The House could take up the bill on Monday.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Hardware",
+      "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,13 +138,13 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Na počítači má hry za milion, za rok jich vydělá i 22. Moje práce je ale i toxická, říká youtuber",
-      "url": "https://cc.cz/na-pocitaci-ma-hry-za-milion-za-rok-jich-vydela-i-22-moje-prace-je-ale-i-toxicka-rika-youtuber/",
-      "description": "Zatímco mu fanoušci z dobré vůle posílají peníze, on je prosí, ať to nepřehánějí. Radek Starý se rozpovídal o chudobě, kasinu i nekončící práci. Článek Na počítači má hry za milion, za rok jich vydělá i 22. Moje práce je ale i toxická, říká youtuber se nejdříve objevil na CzechCrunch .",
+      "title": "Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu",
+      "url": "https://cc.cz/propustil-tisice-lidi-a-manazery-prejmenoval-na-kouce-zakladatel-twitteru-ukazuje-jak-s-ai-meni-firmu/",
+      "description": "Šéf Blocku Jack Dorsey popisuje, jak firmu po masivním propouštění řídí. Do přestavby mu teď vstoupila i pokuta za téměř miliardu dolarů. Článek Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
       "title": "Trump aims to cement lax methane rules for oil and gas",
@@ -66,121 +156,31 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Ze zámečku za šejky. Česká síť klinik FutureLife rozjela v Abú Dhabí byznys s tamní královskou rodinou",
-      "url": "https://cc.cz/ze-zamecku-za-sejky-ceska-sit-klinik-futurelife-rozjela-v-abu-dhabi-byznys-s-kralovskou-rodinou/",
-      "description": "Šéf skupiny Hartenberg Jozef Janov v podcastu Money Maker popsal, jak síť FutureLife otevřela kliniku v Abú Dhabí. Článek Ze zámečku za šejky. Česká síť klinik FutureLife rozjela v Abú Dhabí byznys s tamní královskou rodinou se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "description": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby",
-      "url": "https://cc.cz/nema-v-googlu-zadnou-funkci-a-presto-ho-ridi-spoluzakladatel-sergey-brin-se-vratil-a-obraci-obra-narubysergey-brin-nema-v-googlu-funkci-a-presto-ho-ridi/",
-      "description": "Brinovi lidé tvrdí, že prosekal byrokracii a vrátil Gemini na špičku. Kritici mluví o toxickém prostředí, akcie jsou dole o třetinu. Článek Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
       "source": "TechCrunch",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
       "source": "The Verge",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     }
   ],
   "curiosity": {
-    "title": "The year AI got better, and the backlash got worse",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+    "title": "The Verge’s 2026 holiday gift guide",
+    "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
     "source": "The Verge",
     "language": "en",
-    "category": "AI",
-    "workSignal": "Watch for a concrete workflow you could automate or improve."
+    "category": "Dev",
+    "workSignal": "Potential engineering or developer-productivity takeaway."
   }
 }
