@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:16:30.992835+00:00",
+  "generatedAt": "2026-12-27T12:30:27.774982+00:00",
   "label": "Daily Work Radar",
   "topStory": {
     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -21,26 +21,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "source": "TechCrunch",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "description": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+      "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,9 +48,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Můžou mít výhled na louku i v podzemí. Jak to vypadá, když se miliardáři chystají schovat před apokalypsou",
-      "url": "https://cc.cz/muzou-mit-vyhled-na-louku-i-v-podzemi-jak-to-vypada-kdyz-se-miliardari-chystaji-schovat-pred-apokalypsou/",
-      "description": "Kino, digitální okna a domácí škola. Výrobci luxusních krytů hlásí nápor zájemců a podzemní pevnosti ve velkém lákají šéfy technologických firem. Článek Můžou mít výhled na louku i v podzemí. Jak to vypadá, když se miliardáři chystají schovat před apokalypsou se nejdříve objevil na CzechCrunch .",
+      "title": "O jejich víno byl zájem i v Japonsku, radši ale ubrali. Manželé teď na Moravě chystají vlastní mlékárnu",
+      "url": "https://cc.cz/o-jejich-vino-byl-zajem-i-v-japonsku-radsi-ale-ubrali-manzele-ted-na-morave-chystaji-vlastni-mlekarnu/",
+      "description": "Energetik Vojtěch Novák s manželkou dělá na Moravě víno, chová krávy a taky se starají o turisty. V lednu chtějí otevřít vlastní mlékárnu. Článek O jejich víno byl zájem i v Japonsku, radši ale ubrali. Manželé teď na Moravě chystají vlastní mlékárnu se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -66,26 +66,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "description": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -93,13 +93,13 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Koupil kávovar z bazaru a stánek svařil z trubek v garáži. Teď má jeho síť přes 30 samoobslužných kaváren",
-      "url": "https://cc.cz/koupil-kavovar-z-bazaru-a-stanek-svaril-z-trubek-v-garazi-ted-ma-jeho-sit-pres-30-samoobsluznych-kavaren/",
-      "description": "Jaroslav Kurej provozuje síť kaváren i samoobslužných koutků Kafe Stánek. „Prodělávání peněz je součást růstu,“ říká o své cestě k podnikání. Článek Koupil kávovar z bazaru a stánek svařil z trubek v garáži. Teď má jeho síť přes 30 samoobslužných kaváren se nejdříve objevil na CzechCrunch .",
+      "title": "AI hvězdě, která předběhla i ChatGPT, se svěřovaly miliony lidí. Jejich intimní chaty skončily v dražbě",
+      "url": "https://cc.cz/ai-hvezde-ktera-predbehla-i-chatgpt-se-sverovaly-miliony-lidi-jejich-intimni-chaty-skoncily-v-drazbe/",
+      "description": "Startup bývalých výzkumníků Googlu se pyšnil miliardovou hodnotou. Přesto skončil v insolvenci a účty jeho uživatelů i s chaty se prodaly v dražbě. Článek AI hvězdě, která předběhla i ChatGPT, se svěřovaly miliony lidí. Jejich intimní chaty skončily v dražbě se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -111,26 +111,26 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "source": "TechCrunch",
       "language": "en",
       "category": "AI",
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -138,9 +138,9 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Výrobci se jí vysmáli, dnes má vlastní značku. Bé Hà Nguyen o byznysu i ceně úspěchu",
-      "url": "https://cc.cz/vyrobci-se-ji-vysmali-dnes-ma-vlastni-znacku-be-ha-nguyen-o-byznysu-i-cene-uspechu/",
-      "description": "Od zákulisí byznysu influencerů po budování vlastní značky. Vybíráme nejzajímavější myšlenky Bé Hà Nguyen z podcastu Michala Ptáčka. Článek Výrobci se jí vysmáli, dnes má vlastní značku. Bé Hà Nguyen o byznysu i ceně úspěchu se nejdříve objevil na CzechCrunch .",
+      "title": "Víte co? Průměrnému Čechovi je jeho zdraví ukradené. Své tělo neřeší, dokud neselže, říká Tomáš Šebek",
+      "url": "https://cc.cz/vite-co-prumernemu-cechovi-je-zdravi-ukradene-sve-telo-neresi-dokud-neselze-rika-sebek/",
+      "description": "Chirurg a spoluzakladatel uLékaře.cz Tomáš Šebek v podcastu Money Maker popsal, proč je Čechům jejich zdraví lhostejné, dokud nepřijde nemoc. Článek Víte co? Průměrnému Čechovi je jeho zdraví ukradené. Své tělo neřeší, dokud neselže, říká Tomáš Šebek se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
       "category": "Dev",
@@ -156,18 +156,18 @@
       "workSignal": "Worth tracking if devices, compute, or procurement affect your work."
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
       "source": "TechCrunch",
       "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
+      "category": "Startups",
+      "workSignal": "A signal about tools, vendors, or shifts in the market."
     },
     {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,11 +175,11 @@
     }
   ],
   "curiosity": {
-    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-    "description": "Watching Earth from spacecraft to understand what living planets look like.",
-    "source": "Ars Technica",
-    "language": "en",
+    "title": "Víte co? Průměrnému Čechovi je jeho zdraví ukradené. Své tělo neřeší, dokud neselže, říká Tomáš Šebek",
+    "url": "https://cc.cz/vite-co-prumernemu-cechovi-je-zdravi-ukradene-sve-telo-neresi-dokud-neselze-rika-sebek/",
+    "description": "Chirurg a spoluzakladatel uLékaře.cz Tomáš Šebek v podcastu Money Maker popsal, proč je Čechům jejich zdraví lhostejné, dokud nepřijde nemoc. Článek Víte co? Průměrnému Čechovi je jeho zdraví ukradené. Své tělo neřeší, dokud neselže, říká Tomáš Šebek se nejdříve objevil na CzechCrunch .",
+    "source": "CzechCrunch",
+    "language": "cs",
     "category": "Dev",
     "workSignal": "Potential engineering or developer-productivity takeaway."
   }
