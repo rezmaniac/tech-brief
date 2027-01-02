@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T14:21:07.232496+00:00",
+  "generatedAt": "2027-01-02T12:53:56.432466+00:00",
   "label": "Daily Work Radar",
   "topStory": {
-    "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-    "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-    "description": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
     "source": "Ars Technica",
     "language": "en",
     "category": "Dev",
@@ -12,9 +12,99 @@
   },
   "stories": [
     {
-      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "description": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "Security",
+      "workSignal": "Useful context for safer tools, dependencies, or processes."
+    },
+    {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Hospodyni tu dělala agentka StB. Pražská vila se špionážní minulostí je teď k mání za bezmála 200 milionů",
+      "url": "https://cc.cz/hospodyni-tu-delala-agentka-stb-prazska-vila-se-spionazni-minulosti-je-ted-k-mani-za-bezmala-200-milionu/",
+      "description": "Více než sto let stará vila v Bubenči má přes 700 metrů čtverečních, původní vyřezávané schodiště a minulost spojenou s tajnou policií. Článek Hospodyni tu dělala agentka StB. Pražská vila se špionážní minulostí je teď k mání za bezmála 200 milionů se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "description": "Different cells respond differently, and we don't know what mediates the effect.",
+      "source": "Ars Technica",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "source": "TechCrunch",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "source": "The Verge",
+      "language": "en",
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "description": "Comments",
+      "source": "Hacker News",
+      "language": "en",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Chtěl na Havaji resort a desítky domů. Místo toho zakladatel eBaye daroval 50 hektarů na ochranu přírody",
+      "url": "https://cc.cz/chtel-na-havaji-resort-a-desitky-domu-misto-toho-zakladatel-ebaye-daroval-50-hektaru-na-ochranu-prirody/",
+      "description": "Pierre Omidyar s manželkou darovali pozemky za více než dvě miliardy korun. Jsou na nich mokřady, pobřežní duny i starobylá čedičová hráz. Článek Chtěl na Havaji resort a desítky domů. Místo toho zakladatel eBaye daroval 50 hektarů na ochranu přírody se nejdříve objevil na CzechCrunch .",
+      "source": "CzechCrunch",
+      "language": "cs",
+      "category": "Dev",
+      "workSignal": "Potential engineering or developer-productivity takeaway."
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "description": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
@@ -30,17 +120,17 @@
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-      "description": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
       "source": "The Verge",
       "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
       "description": "Comments",
       "source": "Hacker News",
       "language": "en",
@@ -48,18 +138,18 @@
       "workSignal": "Potential engineering or developer-productivity takeaway."
     },
     {
-      "title": "Kdysi stačilo vyslovit jeho jméno a šéfové velkých firem znervózněli. Dnes mu z pohádkového jmění zbyl zlomek",
-      "url": "https://cc.cz/kdysi-stacilo-vyslovit-jeho-jmeno-a-sefove-velkych-firem-znervozneli-dnes-mu-z-pohadkoveho-jmeni-zbyl-zlomek/",
-      "description": "Jeho jméno nese stadion i fakulta, respekt budil i u šéfů Applu a Netflixu. Dnes se od devadesátiletého miliardáře odvracejí i jeho nejbližší. Článek Kdysi stačilo vyslovit jeho jméno a šéfové velkých firem znervózněli. Dnes mu z pohádkového jmění zbyl zlomek se nejdříve objevil na CzechCrunch .",
+      "title": "Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella",
+      "url": "https://cc.cz/nastup-ai-muze-byt-jako-renesance-tedy-erou-moru-valky-ale-take-mony-lisy-naznacuje-nadella/",
+      "description": "Rok 2027 naznačí, kam lidstvo umělá inteligence zavede. Podle šéfa Microsoftu jsou možné různé scénáře. Inspiroval se dobou renesance. Článek Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella se nejdříve objevil na CzechCrunch .",
       "source": "CzechCrunch",
       "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
+      "category": "AI",
+      "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "description": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "description": "\"I had a vision. I saw gods, wars, and the dark side.\"",
       "source": "Ars Technica",
       "language": "en",
       "category": "Dev",
@@ -75,99 +165,9 @@
       "workSignal": "Watch for a concrete workflow you could automate or improve."
     },
     {
-      "title": "Meet the new tech laws of 2027",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Ani ti nejbližší o tom neví. Před 30 lety na našich PC vypuklo peklo a Češi ho teď činí ještě ďábelštějším",
-      "url": "https://cc.cz/ani-ti-nejblizsi-o-tom-nevi-pred-30-lety-na-nasich-pc-vypuklo-peklo-a-cesi-ho-ted-cini-jeste-dabelstejsim/",
-      "description": "Legendární temné fantasy Diablo slaví třicet let od vydání. Jeho pekelná popularita ani po letech neoslabuje, přiživuje ji i český tým. Článek Ani ti nejbližší o tom neví. Před 30 lety na našich PC vypuklo peklo a Češi ho teď činí ještě ďábelštějším se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "AI",
-      "workSignal": "Watch for a concrete workflow you could automate or improve."
-    },
-    {
-      "title": "What to expect at CES 2027",
-      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
-      "source": "The Verge",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "description": "Comments",
-      "source": "Hacker News",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Staví maringotky na relax i na bydlení. Lidé si s nimi často poprvé v životě splní své sny, říká",
-      "url": "https://cc.cz/stavi-maringotky-na-relax-i-na-bydleni-lide-si-s-nimi-casto-poprve-v-zivote-splni-sve-sny-rika/",
-      "description": "Kateřina Pešková původně postavila jednu maringotku pro své loutkové divadlo. Dnes její Maringotka snů staví desítky dřevěných domků na klíč ročně. Článek Staví maringotky na relax i na bydlení. Lidé si s nimi často poprvé v životě splní své sny, říká se nejdříve objevil na CzechCrunch .",
-      "source": "CzechCrunch",
-      "language": "cs",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-      "source": "Ars Technica",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "description": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "source": "TechCrunch",
-      "language": "en",
-      "category": "Dev",
-      "workSignal": "Potential engineering or developer-productivity takeaway."
-    },
-    {
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "description": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "description": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
       "source": "The Verge",
       "language": "en",
       "category": "Dev",
@@ -175,12 +175,12 @@
     }
   ],
   "curiosity": {
-    "title": "What to expect at CES 2027",
-    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-    "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
-    "source": "The Verge",
-    "language": "en",
-    "category": "Dev",
-    "workSignal": "Potential engineering or developer-productivity takeaway."
+    "title": "Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella",
+    "url": "https://cc.cz/nastup-ai-muze-byt-jako-renesance-tedy-erou-moru-valky-ale-take-mony-lisy-naznacuje-nadella/",
+    "description": "Rok 2027 naznačí, kam lidstvo umělá inteligence zavede. Podle šéfa Microsoftu jsou možné různé scénáře. Inspiroval se dobou renesance. Článek Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella se nejdříve objevil na CzechCrunch .",
+    "source": "CzechCrunch",
+    "language": "cs",
+    "category": "AI",
+    "workSignal": "Watch for a concrete workflow you could automate or improve."
   }
 }
